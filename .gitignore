@@ -1,8 +1,8 @@
 .vscode/
 builddir/
+build/
 
 inputs/*
 !inputs/.gitkeep
 
-problems/*
 !problems/.gitkeep
